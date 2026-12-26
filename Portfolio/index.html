@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>My Personal Portfolio</title>
+</head>
+<body>
+  <header>
+    <nav>
+
+        <button
+            id="menu-toggle"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="nav-links">
+            ☰
+        </button>
+
+      <ul id="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- HOme -->
+    
+
+<section id="home">
+
+    <p class="welcome-text">HELLO, WELCOME TO MY PORTFOLIO</p>
+
+    <h1>Hi, I'm Maneth.</h1>
+
+    <h2>Aspiring Web Developer.</h2>
+
+    <p class="home-description">
+        I enjoy creating websites and exploring new technologies.
+    </p>
+
+    <a href="#projects">View My Projects →</a>
+
+</section>
+
+
+
+    <!-- About -->
+    
+    <section id="about">
+      <div class="about-container">
+
+        <div class="about-image">
+            <img src="./images/profile.jpg" alt="My profile photo">
+        </div>
+
+          <div class="about-content">
+            <h2>About Me</h2>
+
+            <h3>I'm an Aspiring Web Developer</h3>
+
+            <p>
+                Hello! I'm a university IT student
+                passionate about technology and programming.
+                I enjoy learning how to build websites
+                and solving problems through code.
+            </p>
+
+            <p>
+                My goal is to become a professional
+                web developer and create useful
+                applications for people.
+            </p>
+
+            <a href="#contact" class="about-btn">
+                Contact Me
+            </a>
+          </div>
+
+      </div>
+    </section>
+
+
+    <!-- Skills -->
+      
+    <section id="skills">
+      <div class="skills-container">
+
+        <h2>My Skills</h2>
+        <p class="skills-description">
+            Technologies and programming languages
+            I'm currently learning.
+        </p>
+
+        <div class="skills-grid">
+
+            <div class="skill-card">
+                <h3>HTML</h3>
+                <p>Practicing</p>
+                <progress value="70" max="100"></progress>
+            </div>
+
+            <div class="skill-card">
+                <h3>CSS</h3>
+                <p>Practicing</p>
+                <progress value="60" max="100"></progress>
+            </div>
+
+            <div class="skill-card">
+                <h3>JavaScript</h3>
+                <p>Learning</p>
+                <progress value="35" max="100"></progress>
+            </div>
+
+            <div class="skill-card">
+                <h3>Python</h3>
+                <p>Learning</p>
+                <progress value="40" max="100"></progress>
+            </div>
+
+            <div class="skill-card">
+                <h3>Java</h3>
+                <p>Learning</p>
+                <progress value="40" max="100"></progress>
+            </div>
+
+            <div class="skill-card">
+                <h3>C#</h3>
+                <p>Learning</p>
+                <progress value="35" max="100"></progress>
+            </div>
+
+            <div class="skill-card">
+                <h3>SQL</h3>
+                <p>Learning</p>
+                <progress value="30" max="100"></progress>
+            </div>
+
+            <div class="skill-card">
+                <h3>Git</h3>
+                <p>Learning</p>
+                <progress value="30" max="100"></progress>
+            </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    
+    
+<section id="projects">
+
+    <div class="projects-container">
+
+        <h2>My Projects</h2>
+
+        <p class="project-description">
+            Here are some projects I have worked on
+            while learning.
+        </p>
+
+        <div class="projects-grid">
+
+            <!-- Project 1 -->
+            <article class="project-card">
+
+                <img src="images/portfolio.jpg"
+                     alt="Personal portfolio website screenshot">
+
+                <div class="project-info">
+
+                    <h3>Personal Portfolio</h3>
+
+                    <p>
+                        A responsive personal website
+                        to introduce myself and showcase
+                        my programming skills.
+                    </p>
+
+                    <div class="project-tech">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                    </div>
+
+                    <div class="project-links">
+                        <a href="https://github.com/yourusername/project1">
+                            GitHub
+                        </a>
+
+                        <a href="https://your-live-demo.com">
+                            Live Demo
+                        </a>
+                    </div>
+
+                </div>
+            </article>
+
+
+            <!-- Project 2 -->
+            <article class="project-card">
+
+                <img src="./images/projects.jpg"
+                     alt="Online clothing shop screenshot">
+
+                <div class="project-info">
+
+                    <h3>Online Shopping Website</h3>
+
+                    <p>
+                        An online clothing shop where
+                        customers can browse products
+                        and contact the shop owner.
+                    </p>
+
+                    <div class="project-tech">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                    </div>
+
+                    <div class="project-links">
+                        <a href="https://github.com/yourusername/project2">
+                            GitHub
+                        </a>
+
+                        <a href="#">
+                            Live Demo
+                        </a>
+                    </div>
+
+                </div>
+            </article>
+
+
+            <!-- Project 3 -->
+            <!-- <article class="project-card">
+
+                <img src="images/project-3.png"
+                     alt="Student management application screenshot">
+
+                <div class="project-info">
+
+                    <h3>project name</h3>
+
+                    <p>
+                        
+                    </p>
+
+                    <div class="project-tech">
+                        <span>C#</span>
+                        <span>SQL</span>
+                        <span>.NET</span>
+                    </div>
+
+                    <div class="project-links">
+                        <a href="https://github.com/yourusername/project3">
+                            GitHub
+                        </a>
+
+                        <a href="#">
+                            Live Demo
+                        </a>
+                    </div>
+
+                </div>
+            </article> -->
+
+        </div>
+    </div>
+
+</section>
+
+
+
+    <!-- Contact -->
+    
+    <section id="contact">
+
+        <h2>Let's Connect</h2>
+
+        <p>
+            Feel free to contact me for opportunities,
+            collaboration, or just to say hello.
+        </p>
+
+        <div class="contact-links">
+
+            <a href="mailto:mneth5379@email.com">
+            <i>Email Me</i>
+            </a>
+
+            <a href="https://github.com/yourusername"
+                target="_blank">
+            GitHub
+            </a>
+
+            <a href="https://t.me/Neth_hhh"
+                target="_blank">
+            Telegram
+            </a>
+
+        </div>
+
+    </section>
+
+    <button id="back-to-top" class="back-to-top"
+        aria-label="Back to top" hidden>
+    ↑
+    </button>
+
+    <footer>
+        <p>© 2026 Maneth. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
