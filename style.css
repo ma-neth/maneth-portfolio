@@ -184,7 +184,7 @@ nav a:hover::after {
     gap: 70px;
     width: max-content;
     
-    animation: moveLogos 9s linear infinite;
+    animation: moveLogos 10s linear infinite;
     
 }
 
